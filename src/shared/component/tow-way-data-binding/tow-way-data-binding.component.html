@@ -1,0 +1,53 @@
+<h2 class="bg-primary">Two Way Data Binding</h2>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Two Way Data Binding</h2>
+                </div>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for=""></label>
+                        <input type="text" #titleRef class="form-control">
+                        <select name="" id="" class="form-control mt-4" #statusRef>
+                            <option value="true">Completed</option>
+                            <option value="false">Pending</option>
+                        </select>
+                        <button class="btn btn-primary btn-block mt-4">ADD TODO</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="col-md-8">
+            <table class="table table-borderd">
+                <thead>
+                    <tr>
+                        <th>Sr.No</th>
+                        <th>
+                            Todo-Item
+                        </th>
+                        <th>Status</th>
+                        <th>Edit</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let todo of todoObj; index as i">
+                        <td>{{i + 1}}</td>
+                        <td>{{todo.title}}</td>
+                        <td>{{todo.completed}}</td>
+                        <td><button mat-icon-button color="primary" aria-label="Example icon button with a menu icon" >
+        <mat-icon>edit</mat-icon>
+      </button></td>
+                   <td><button mat-icon-button color="warn" aria-label="Example icon button with a menu icon">
+        <mat-icon>delete</mat-icon>
+      </button></td>
+
+                    </tr>
+                </tbody>
+            </table>
+    </div>
+    </div> -->
+
+</div>

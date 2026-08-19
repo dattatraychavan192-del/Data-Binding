@@ -1,0 +1,54 @@
+<h2 class="bg-info text-center">withoutViewChild</h2>
+<div class="container-fluid">
+    <div class="row d-flex justify-content-center mt-4">
+        <div class="col-md-4 mt-4">
+        <div class="card">
+            <div class="card-header text-center">TODO</div>
+            <div class="card-body">
+                <div class="form-group">
+                    <label for="" >Enter Todo</label>
+                    <input type="text" class="form-control" #titleRef>
+                </div>
+                <label for="">Status</label>
+                <select name="" id="status" class="form-control" #statusRef>
+                    <option value="true">Completed</option>
+                    <option value="Pending">Pending</option>
+                </select>
+                <button class="btn btn-primary btn-block mt-4" *ngIf="!IsinEditmode" (click)="addTodo(titleRef,statusRef)">Add Todo</button>
+                <button class="btn btn-success btn-block mt-4" *ngIf="IsinEditmode" (click)="updateTodo(titleRef,statusRef)">Add Todo</button>
+
+            </div>
+        </div>
+    </div>
+
+        <div class="col-md-8">
+            <table class="table table-borderd">
+                <thead>
+                    <tr>
+                        <th>Sr.No</th>
+                        <th>
+                            Todo-Item
+                        </th>
+                        <th>Status</th>
+                        <th>Edit</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let todo of todoObj; index as i">
+                        <td>{{i + 1}}</td>
+                        <td>{{todo.title}}</td>
+                        <td>{{todo.completed}}</td>
+                        <td><button mat-icon-button color="primary" aria-label="Example icon button with a menu icon" >
+        <mat-icon>edit</mat-icon>
+      </button></td>
+                   <td><button mat-icon-button color="warn" aria-label="Example icon button with a menu icon">
+        <mat-icon>delete</mat-icon>
+      </button></td>
+
+                    </tr>
+                </tbody>
+            </table>
+    </div>
+
+</div>
